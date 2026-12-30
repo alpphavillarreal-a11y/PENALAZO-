@@ -1,0 +1,13 @@
+PENALAZO!! - primera base Android
+
+Esta carpeta contiene un proyecto Android nativo sencillo que muestra el prototipo jugable dentro de una WebView.
+
+Para compilarlo en GitHub desde un teléfono:
+1. Crear un repositorio nuevo en GitHub llamado PENALAZO.
+2. Subir el CONTENIDO de esta carpeta al repositorio (incluida la carpeta .github).
+3. Abrir la pestaña Actions y habilitar workflows si GitHub lo solicita.
+4. Ejecutar el workflow "Crear APK PENALAZO" con Run workflow, o hacer un commit a main.
+5. Cuando termine en verde, abrir la ejecución y descargar el artifact "PENALAZO-APK".
+6. Descomprimir el artifact y abrir app-debug.apk en Android para instalarlo. Si Android lo solicita, permitir instalación desde esa fuente.
+
+Esta versión es una primera prueba: penales 2D contra CPU, cinco tiros, saldo local de monedas. No incluye todavía 3D realista, cuentas, servidores ni multijugador online.
